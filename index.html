@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card - Assignment 10</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="card-container">
+      <div class="card-header">
+        <button class="icon-btn share-btn" aria-label="Share profile">
+          <i class="fa-solid fa-share-nodes"></i>
+        </button>
+      </div>
+
+      <div class="profile-main">
+        <div class="avatar-wrapper">
+          <img
+            src="me.jpeg"
+            alt="Profile Picture"
+            class="profile-img" />
+        </div>
+        <h1 class="profile-name">Muhammad Ismail</h1>
+
+        <p class="profile-role">
+          Frontend Developer & Software Engineering Student
+        </p>
+
+        <div class="tags-container">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+
+        <div class="profile-stats">
+          <div class="stat-item">
+            <div class="stat-value">
+              <i class="fa-solid fa-star star-icon"></i> 4.8
+            </div>
+            <div class="stat-label">Rating</div>
+          </div>
+
+          <div class="stat-divider"></div>
+
+          <div class="stat-item">
+            <div class="stat-value">$10K+</div>
+            <div class="stat-label">Earned</div>
+          </div>
+
+          <div class="stat-divider"></div>
+
+          <div class="stat-item">
+            <div class="stat-value">$25/hr</div>
+            <div class="stat-label">Rate</div>
+          </div>
+        </div>
+
+        <div class="card-footer">
+          <button class="cta-button">Get in touch</button>
+          <button
+            class="icon-btn bookmark-btn"
+            id="bookmarkToggle"
+            aria-label="Bookmark profile">
+            <i class="fa-regular fa-bookmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <script src="index.js"></script>
+    </body>
+  </html>
